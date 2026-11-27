@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKYCAST - Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo"><i class="fa-solid fa-cloud-sun"></i> SKYCAST</h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#weather">Weather</a></li>
+                <li><a href="#forecast">Forecast</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <button class="menu-icon" id="menuIcon">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">YOUR WEATHER, YOUR WORLD</p>
+            <h1>Discover The <span>Weather</span> Around You</h1>
+            <p class="hero-text">
+                Stay prepared for every moment with accurate weather updates
+                and beautiful forecasts.
+            </p>
+
+            <a href="#weather" class="hero-btn">Explore Weather <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="hero-image">
+            <i class="fa-solid fa-cloud-sun"></i>
+        </div>
+    </section>
+
+    <section class="weather-section" id="weather">
+        <div class="section-heading">
+            <p>LIVE WEATHER</p>
+            <h2>Check Your Weather</h2>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter your city name...">
+            <button id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+        </div>
+
+        <p class="error" id="error"></p>
+
+        <div class="weather-card">
+            <div class="weather-info">
+                <p class="location" id="city">Gujranwala, Pakistan</p>
+                <h1 id="temperature">28°C</h1>
+                <p id="description">Partly Cloudy</p>
+            </div>
+
+            <div class="weather-icon">
+                <i class="fa-solid fa-cloud-sun" id="weatherIcon"></i>
+            </div>
+        </div>
+
+        <div class="weather-details">
+            <div class="detail-card">
+                <i class="fa-solid fa-droplet"></i>
+                <p>Humidity</p>
+                <h3 id="humidity">65%</h3>
+            </div>
+
+            <div class="detail-card">
+                <i class="fa-solid fa-wind"></i>
+                <p>Wind Speed</p>
+                <h3 id="wind">12 km/h</h3>
+            </div>
+
+            <div class="detail-card">
+                <i class="fa-solid fa-temperature-half"></i>
+                <p>Feels Like</p>
+                <h3 id="feelsLike">30°C</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="forecast-section" id="forecast">
+        <div class="section-heading">
+            <p>PLAN AHEAD</p>
+            <h2>Weather Highlights</h2>
+        </div>
+
+        <div class="forecast-container">
+            <div class="forecast-card">
+                <p>Monday</p>
+                <i class="fa-solid fa-sun"></i>
+                <h3>29°C</h3>
+                <span>Sunny</span>
+            </div>
+
+            <div class="forecast-card">
+                <p>Tuesday</p>
+                <i class="fa-solid fa-cloud-sun"></i>
+                <h3>27°C</h3>
+                <span>Partly Cloudy</span>
+            </div>
+
+            <div class="forecast-card">
+                <p>Wednesday</p>
+                <i class="fa-solid fa-cloud-rain"></i>
+                <h3>23°C</h3>
+                <span>Rainy</span>
+            </div>
+
+            <div class="forecast-card">
+                <p>Thursday</p>
+                <i class="fa-solid fa-cloud"></i>
+                <h3>25°C</h3>
+                <span>Cloudy</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="about-icon">
+            <i class="fa-solid fa-cloud-sun-rain"></i>
+        </div>
+
+        <div class="about-content">
+            <p>ABOUT SKYCAST</p>
+            <h2>Every Forecast Tells A Story</h2>
+            <p>
+                SKYCAST helps you stay informed about the weather.
+                Explore current conditions and plan your day with confidence.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <h2><i class="fa-solid fa-cloud-sun"></i> SKYCAST</h2>
+        <p>Your world, your weather.</p>
+        <p class="copyright">© 2026 SKYCAST. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
